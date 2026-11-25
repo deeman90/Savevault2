@@ -1,0 +1,270 @@
+{
+  "settings": {
+    "hubName": "Save Vault",
+    "creatorHandle": "@savevault",
+    "tagline": "Curated templates, design systems, playbooks, and studio stems for paying members.",
+    "allowPublicPreviews": true,
+    "defaultPermission": "download",
+    "showDownloadCounts": true
+  },
+  "products": [
+    {
+      "id": "prod-free",
+      "name": "Free Starter Pass",
+      "priceLabel": "$0",
+      "billingCycle": "Free forever",
+      "description": "Open access to starter checklists and foundational grid documentation.",
+      "memberCount": 1420,
+      "isDefaultFree": true
+    },
+    {
+      "id": "prod-pro",
+      "name": "Pro Creator Bundle",
+      "priceLabel": "$5",
+      "billingCycle": "per month",
+      "description": "Unlocks every folder, playbook PDF, template kit, and studio audio stem.",
+      "memberCount": 410
+    },
+    {
+      "id": "prod-lifetime",
+      "name": "All-Access Lifetime Vault",
+      "priceLabel": "$500",
+      "billingCycle": "one-time",
+      "description": "Unlocks every folder, proprietary strategy PDFs, and lossless studio audio stems.",
+      "memberCount": 112
+    }
+  ],
+  "folders": [
+    {
+      "id": "folder-systems",
+      "name": "01. Notion & Finance Systems",
+      "description": "Revenue ledgers, launch checklists, and creator operating templates.",
+      "coverUrl": "/src/assets/images/cover_notion_system_1795509775945.jpg",
+      "sortOrder": 1,
+      "createdAt": "2026-10-12T10:00:00Z"
+    },
+    {
+      "id": "folder-design",
+      "name": "02. UI & Editorial Design Kits",
+      "description": "Token JSON specs, grid layout guides, and vector interface marks.",
+      "coverUrl": "/src/assets/images/cover_design_kit_1795509774856.jpg",
+      "sortOrder": 2,
+      "createdAt": "2026-10-18T14:30:00Z"
+    },
+    {
+      "id": "folder-playbooks",
+      "name": "03. Playbooks & Research PDFs",
+      "description": "Executive monetization guides and member-only tactical briefings.",
+      "coverUrl": "/src/assets/images/cover_trading_playbook_1795509774780.jpg",
+      "sortOrder": 3,
+      "createdAt": "2026-11-02T09:15:00Z"
+    },
+    {
+      "id": "folder-audio",
+      "name": "04. Audio & Creator Stems",
+      "description": "Royalty-free ambient pulses and studio loop stems for video creators.",
+      "coverUrl": "/src/assets/images/cover_sound_pack_1795509775074.jpg",
+      "sortOrder": 4,
+      "createdAt": "2026-11-10T16:45:00Z"
+    }
+  ],
+  "files": [
+    {
+      "id": "file-checklist",
+      "name": "Whop Files Launch Checklist",
+      "originalFilename": "Creator_Launch_Checklist.md",
+      "folderId": "folder-systems",
+      "description": "Step-by-step release checklist for configuring gated downloads and cover assets.",
+      "category": "doc",
+      "mimeType": "text/markdown",
+      "sizeBytes": 299,
+      "thumbnailUrl": "/src/assets/images/cover_notion_system_1795509775945.jpg",
+      "accessPermission": "download",
+      "requiredProductIds": [],
+      "downloads": 842,
+      "views": 1510,
+      "revision": "1.4",
+      "createdAt": "2026-10-14T11:20:00Z",
+      "updatedAt": "2026-11-18T08:15:00Z",
+      "storedFilename": "seed-launch-checklist.md"
+    },
+    {
+      "id": "file-ledger",
+      "name": "Q4 Creator Revenue & Payout Ledger",
+      "originalFilename": "Q4_Creator_Revenue_Ledger.csv",
+      "folderId": "folder-systems",
+      "description": "Structured CSV ledger tracking monthly recurring tiers, churn, and net payouts.",
+      "category": "doc",
+      "mimeType": "text/csv",
+      "sizeBytes": 348,
+      "thumbnailUrl": "/src/assets/images/cover_notion_system_1795509775945.jpg",
+      "accessPermission": "download",
+      "requiredProductIds": [
+        "prod-pro",
+        "prod-lifetime"
+      ],
+      "downloads": 318,
+      "views": 612,
+      "revision": "2.1",
+      "createdAt": "2026-10-20T15:00:00Z",
+      "updatedAt": "2026-11-19T12:00:00Z",
+      "storedFilename": "seed-ledger.csv"
+    },
+    {
+      "id": "file-grid-guide",
+      "name": "Editorial Layout & Grid Architecture",
+      "originalFilename": "UI_Grid_Architecture_Guide.md",
+      "folderId": "folder-design",
+      "description": "Spacing math, typographic scale, and clean card discipline reference manual.",
+      "category": "doc",
+      "mimeType": "text/markdown",
+      "sizeBytes": 723,
+      "thumbnailUrl": "/src/assets/images/cover_design_kit_1795509774856.jpg",
+      "accessPermission": "download",
+      "requiredProductIds": [],
+      "downloads": 619,
+      "views": 1104,
+      "revision": "1.2",
+      "createdAt": "2026-10-22T09:30:00Z",
+      "updatedAt": "2026-11-11T17:10:00Z",
+      "storedFilename": "seed-grid-guide.md"
+    },
+    {
+      "id": "file-tokens",
+      "name": "Editorial Design Tokens Spec",
+      "originalFilename": "Editorial_Design_Tokens.json",
+      "folderId": "folder-design",
+      "description": "Production JSON design tokens ready for Tailwind CSS and Figma variables.",
+      "category": "code",
+      "mimeType": "application/json",
+      "sizeBytes": 397,
+      "thumbnailUrl": "/src/assets/images/cover_design_kit_1795509774856.jpg",
+      "accessPermission": "download",
+      "requiredProductIds": [
+        "prod-pro",
+        "prod-lifetime"
+      ],
+      "downloads": 274,
+      "views": 495,
+      "revision": "2.4",
+      "createdAt": "2026-10-28T13:10:00Z",
+      "updatedAt": "2026-11-20T10:05:00Z",
+      "storedFilename": "seed-tokens.json"
+    },
+    {
+      "id": "file-svg-marks",
+      "name": "Studio Grid Marks Vector Pack",
+      "originalFilename": "Studio_Grid_Marks.svg",
+      "folderId": "folder-design",
+      "description": "Clean geometric vector emblem components for storefront and product headers.",
+      "category": "image",
+      "mimeType": "image/svg+xml",
+      "sizeBytes": 648,
+      "thumbnailUrl": "/src/assets/images/cover_design_kit_1795509774856.jpg",
+      "accessPermission": "download",
+      "requiredProductIds": [
+        "prod-pro",
+        "prod-lifetime"
+      ],
+      "downloads": 196,
+      "views": 408,
+      "revision": "1.0",
+      "createdAt": "2026-11-01T14:40:00Z",
+      "updatedAt": "2026-11-12T09:00:00Z",
+      "storedFilename": "seed-grid-marks.svg"
+    },
+    {
+      "id": "file-playbook",
+      "name": "Creator Digital Vault Playbook",
+      "originalFilename": "Creator_Digital_Vault_Playbook_2026.pdf",
+      "folderId": "folder-playbooks",
+      "description": "Comprehensive PDF briefing on tiered membership vaults and preview-only gating.",
+      "category": "pdf",
+      "mimeType": "application/pdf",
+      "sizeBytes": 1457,
+      "thumbnailUrl": "/src/assets/images/cover_trading_playbook_1795509774780.jpg",
+      "accessPermission": "view_only",
+      "requiredProductIds": [
+        "prod-pro",
+        "prod-lifetime"
+      ],
+      "downloads": 0,
+      "views": 389,
+      "revision": "2.4",
+      "createdAt": "2026-11-05T16:20:00Z",
+      "updatedAt": "2026-11-21T11:45:00Z",
+      "storedFilename": "seed-playbook.pdf"
+    },
+    {
+      "id": "file-audio-stem",
+      "name": "Analog Pulse Loop 120 BPM",
+      "originalFilename": "Analog_Pulse_Loop_120BPM.wav",
+      "folderId": "folder-audio",
+      "description": "24-bit style synthesized rhythmic chord stem ready for creator video intros.",
+      "category": "audio",
+      "mimeType": "audio/wav",
+      "sizeBytes": 88244,
+      "thumbnailUrl": "/src/assets/images/cover_sound_pack_1795509775074.jpg",
+      "accessPermission": "download",
+      "requiredProductIds": [
+        "prod-pro",
+        "prod-lifetime"
+      ],
+      "downloads": 148,
+      "views": 312,
+      "revision": "1.1",
+      "createdAt": "2026-11-14T18:00:00Z",
+      "updatedAt": "2026-11-22T15:30:00Z",
+      "storedFilename": "seed-audio-loop.wav"
+    }
+  ],
+  "activity": [
+    {
+      "type": "upload",
+      "fileName": "2 files into Smoke Test Folder",
+      "actorLabel": "Creator Admin",
+      "id": "act-0316ad48",
+      "timestamp": "2026-11-24T14:39:47.028Z"
+    },
+    {
+      "type": "download",
+      "fileId": "file-audio-stem",
+      "fileName": "Analog Pulse Loop 120 BPM",
+      "actorLabel": "Active Member",
+      "id": "act-52d2f05c",
+      "timestamp": "2026-11-24T10:54:30.351Z"
+    },
+    {
+      "id": "act-1",
+      "type": "download",
+      "fileId": "file-ledger",
+      "fileName": "Q4 Creator Revenue & Payout Ledger",
+      "actorLabel": "Member #408 (Pro Bundle)",
+      "timestamp": "2026-11-23T22:18:00Z"
+    },
+    {
+      "id": "act-2",
+      "type": "preview",
+      "fileId": "file-playbook",
+      "fileName": "Creator Digital Vault Playbook",
+      "actorLabel": "Member #109 (Lifetime Vault)",
+      "timestamp": "2026-11-23T21:44:00Z"
+    },
+    {
+      "id": "act-3",
+      "type": "download",
+      "fileId": "file-audio-stem",
+      "fileName": "Analog Pulse Loop 120 BPM",
+      "actorLabel": "Member #109 (Lifetime Vault)",
+      "timestamp": "2026-11-23T20:10:00Z"
+    },
+    {
+      "id": "act-4",
+      "type": "upload",
+      "fileId": "file-tokens",
+      "fileName": "Editorial Design Tokens Spec",
+      "actorLabel": "Creator Admin",
+      "timestamp": "2026-11-20T10:05:00Z"
+    }
+  ]
+}

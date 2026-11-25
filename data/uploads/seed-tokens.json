@@ -1,0 +1,26 @@
+{
+  "system": "Editorial Grid System",
+  "version": "2.4",
+  "palette": {
+    "canvas": "#FAFAFA",
+    "surface": "#FFFFFF",
+    "ink": "#09090B",
+    "muted": "#52525B",
+    "accent": "#FF542E"
+  },
+  "typography": {
+    "display": "Plus Jakarta Sans",
+    "body": "DM Sans",
+    "mono": "JetBrains Mono"
+  },
+  "spacingScale": [
+    4,
+    8,
+    12,
+    16,
+    24,
+    32,
+    48,
+    64
+  ]
+}

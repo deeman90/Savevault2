@@ -1,0 +1,8 @@
+{
+  "name": "Save vault ",
+  "description": "Creator digital file vault and member storefront for gated downloads, previews, and product access.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
